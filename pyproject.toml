@@ -1,0 +1,15 @@
+[project]
+name = "defectscope"
+version = "0.1.0"
+description = "Unsupervised visual anomaly detection for industrial quality control, end-to-end with MLOps + edge deployment."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

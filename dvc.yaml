@@ -1,0 +1,23 @@
+stages:
+  download:
+    cmd: python -m src.data.download
+    outs:
+      - data/raw/mvtec_ad
+
+  train:
+    cmd: python -m src.models.train
+    deps:
+      - data/raw/mvtec_ad
+      - src/models/train.py
+    params:
+      - configs/config.yaml
+    outs:
+      - outputs
+
+  export:
+    cmd: python -m src.models.export_onnx
+    deps:
+      - outputs
+      - src/models/export_onnx.py
+    outs:
+      - models/patchcore.onnx

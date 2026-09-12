@@ -1,0 +1,4 @@
+name: padim
+backbone: resnet18
+layers: [layer1, layer2, layer3]
+n_features: 100

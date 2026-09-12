@@ -1,0 +1,6 @@
+name: mvtec_ad
+root: data/raw/mvtec_ad
+category: bottle  # bottle, cable, capsule, carpet, grid, hazelnut, leather, metal_nut, pill, screw, tile, toothbrush, transistor, wood, zipper
+image_size: 256
+batch_size: 32
+num_workers: 4
