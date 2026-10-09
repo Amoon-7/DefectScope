@@ -26,3 +26,5 @@ mlflow.db
 
 # OS
 .DS_Store
+!data/raw/*.dvc
+!data/processed/*.dvc
