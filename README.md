@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/defectscope-banner.gif" width="480" alt="DefectScope">
+</p>
+
 # DefectScope
 
 **Détection d'anomalies visuelles non-supervisée pour le contrôle qualité industriel — pipeline end-to-end avec MLOps, CI/CD et déploiement edge.**
