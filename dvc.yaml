@@ -2,15 +2,15 @@ stages:
   download:
     cmd: python -m src.data.download
     outs:
-      - data/raw/mvtec_ad
+      - data/raw/mvtec_ad:
+          persist: true
 
   train:
     cmd: python -m src.models.train
     deps:
       - data/raw/mvtec_ad
       - src/models/train.py
-    params:
-      - configs/config.yaml
+      - configs
     outs:
       - outputs
 

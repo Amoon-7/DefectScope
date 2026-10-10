@@ -1,0 +1,10 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python -m src.data.download
+    outs:
+    - path: data/raw/mvtec_ad
+      hash: md5
+      md5: 85a8105bca6eccc60510a84de813ddc2.dir
+      size: 5271247124
+      nfiles: 6644
